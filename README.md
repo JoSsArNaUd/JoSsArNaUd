@@ -49,7 +49,7 @@ CMD ["learn", "build", "ship", "repeat"]
 
 ## 🌿 The pond
 
-My contribution graph keeps two pets alive. The more I commit, the better they eat.
+My contribution graph keeps two pets alive. The more I commit, the better they eat!
 
 <p align="center">
   <picture>
