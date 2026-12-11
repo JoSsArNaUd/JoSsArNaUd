@@ -1,81 +1,60 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&fontColor=ffffff&color=0:FCB6D0,20:F4BBBB,40:E3A6AE,60:FFA883,80:FD866E,100:F25C6E&text=Hi,%20I'm%20Josselin%20Arnaud%20👋&height=250&fontAlignY=40"/>
-</p>
+```text
+JOSSELIN(1)                    Field Manual                    JOSSELIN(1)
 
-<p align="center">
-  <a href="https://github.com/JoSsArNaUd">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F25C6E&center=true&vCenter=true&width=520&lines=Engineering+student+%40+HEIA-FR;Vue+%C2%B7+Nuxt+%C2%B7+TypeScript+%C2%B7+Docker;From+Fribourg%2C+Switzerland+%F0%9F%87%A8%F0%9F%87%AD;docker+run+josselin%2Farnaud" alt="Typing intro" />
-  </a>
-</p>
+NAME
+     josselin — builds the interface, then the server it runs on
 
----
+SYNOPSIS
+     josselin [--front-end] [--infra] [--ship]
 
-## 🐳 `docker build -t josselin .`
-
-Instead of a bio, here's the recipe:
-
-```dockerfile
-FROM switzerland/fribourg:bilingual
-
-LABEL role="Engineering student" \
-      school="HEIA-FR — School of Engineering and Architecture of Fribourg" \
-      previously="Apprentice IT Technician (ICT-Berufsbildung Schweiz)"
-
-WORKDIR /home/josselin
-
-# front end by day...
-RUN npm install vue nuxt typescript tailwindcss
-# ...infrastructure by night
-RUN apt-get install -y docker kubernetes ansible nginx
-
-HEALTHCHECK CMD git push || exit 1
-CMD ["learn", "build", "ship", "repeat"]
+DESCRIPTION
+     Engineering student at HEIA-FR, the School of Engineering and
+     Architecture of Fribourg, Switzerland. Trained first as an IT
+     technician, which is why the stack below goes all the way down.
 ```
 
----
+### OPTIONS
 
-## 🧰 The stack (layer by layer)
+<table>
+  <tr>
+    <td><code>--front-end</code></td>
+    <td>Vue, Nuxt, TypeScript, Tailwind CSS, Nuxt UI, Reka UI, Vuetify, React, Vite, Electron</td>
+  </tr>
+  <tr>
+    <td><code>--back-end</code></td>
+    <td>Node.js, Express, PHP, Java, Python, MySQL, MariaDB</td>
+  </tr>
+  <tr>
+    <td><code>--infra</code></td>
+    <td>Docker, Kubernetes, Ansible, Vagrant, Nginx, Apache, Windows Server, Linux</td>
+  </tr>
+  <tr>
+    <td><code>--ship</code></td>
+    <td>Git, GitHub Actions, GitLab, ESLint, Prettier, Postman</td>
+  </tr>
+</table>
 
-| Layer | Tools |
-| :-- | :-- |
-| 🖋️ **Languages** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,py,php" /> |
-| 🖌️ **Front end** | <img src="https://skillicons.dev/icons?i=nuxtjs,vue,vuetify,react,tailwind,vite,electron" /> <br> <img alt="Nuxt UI" src="https://img.shields.io/badge/Nuxt%20UI-00DC82?style=flat-square&logo=nuxt&logoColor=white" /> <img alt="Reka UI" src="https://img.shields.io/badge/Reka%20UI-4FC08D?style=flat-square" /> |
-| ⚙️ **Back end & runtime** | <img src="https://skillicons.dev/icons?i=nodejs,express,nginx,mysql" /> <br> <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" /> <img alt="Apache" src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" /> <img alt="Windows Server" src="https://img.shields.io/badge/Windows%20Server-00A4EF?style=flat-square" /> |
-| ☁️ **DevOps & cloud** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,githubactions,git,github,gitlab" /> <br> <img alt="Vagrant" src="https://img.shields.io/badge/Vagrant-1563FF?style=flat-square&logo=vagrant&logoColor=white" /> |
-| 🛠️ **Tooling** | <img src="https://skillicons.dev/icons?i=npm,postman" /> <br> <img alt="ESLint" src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" /> <img alt="Prettier" src="https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black" /> |
-| 💻 **Systems** | <img src="https://skillicons.dev/icons?i=linux,apple,windows" /> |
+### ENVIRONMENT
 
----
-
-## 🌿 The pond
-
-My contribution graph keeps two pets alive. The more I commit, the better they eat!
+Two scheduled jobs in this repository read my contribution graph every night.
+One sends a snake through it. The other draws a koi from the day that just ended.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoSsArNaUd/JoSsArNaUd/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoSsArNaUd/JoSsArNaUd/output/github-contribution-grid-snake.svg" />
-    <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/JoSsArNaUd/JoSsArNaUd/output/github-contribution-grid-snake.svg" />
+    <img alt="A snake moving through my contribution graph" src="https://raw.githubusercontent.com/JoSsArNaUd/JoSsArNaUd/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="koi/koi.gif" width="45%" alt="Today's koi, drawn from my contributions" />
-  <br>
+  <img src="koi/koi.gif" width="40%" alt="Today's koi, drawn from yesterday's contributions" />
 </p>
 
----
+### SEE ALSO
 
-## 📫 `EXPOSE 443`
+[linkedin(1)](https://www.linkedin.com/in/josselin-arnaud-1bb02b2b1)
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/josselin-arnaud-1bb02b2b1">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-Thanks for stopping by. Ports are open, feel free to reach out !
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:FCB6D0,20:F4BBBB,40:E3A6AE,60:FFA883,80:FD866E,100:F25C6E"/>
-</p>
+```text
+Fribourg, CH                     ports open                    JOSSELIN(1)
+```
