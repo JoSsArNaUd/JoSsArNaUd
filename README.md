@@ -2,10 +2,10 @@
 JOSSELIN(1)                    Field Manual                    JOSSELIN(1)
 
 NAME
-     josselin — builds the interface, then the server it runs on
+     josselin — builds the interface, the backend, and then the server it runs on
 
 SYNOPSIS
-     josselin [--front-end] [--infra] [--ship]
+     josselin [--full-stack] [--infra] [--ship]
 
 DESCRIPTION
      Engineering student at HEIA-FR, the School of Engineering and
